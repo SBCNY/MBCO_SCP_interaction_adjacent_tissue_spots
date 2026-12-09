@@ -1,0 +1,1 @@
+To implement the Hungarian algorithm into our pipeline, we used and modified code written by Ivan Jurin downloaded from https://github.com/An4sHafez/hungarian-algorithm-ah. That code was made available under the GNU GENERAL PUBLIC LICENSE.
