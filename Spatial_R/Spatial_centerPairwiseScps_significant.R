@@ -191,12 +191,6 @@ Get_cluster_memberships_for_sourceTargetScps = function(cluster_centerPairwiseSc
    return (cluster_memberships)
 }#End - Get_cluster_memberships_for_sourceTargetScps
 
-Generate_plots_summarizing_removedSignificances = function(plot_centerPairwiseScps, max_pvalue_cutoff)
-{#Begin - Generate_plots_summarizing_removedSignificances
-  
-}#End - Generate_plots_summarizing_removedSignificances
-
-
 Generate_plots_summarizing_nw_mappingResults_for_same_nw_significant_and_other_scps = function(plot_centerPairwiseScps, max_pvalue_cutoff, separate_removed_significances)
 {#Begin - Generate_plots_summarizing_nw_mappingResults_for_same_nw_significant_and_other_scps
     indexSig_nw = which(plot_centerPairwiseScps$AvgMinLog10PUs_CREsSCP_largerEqual_pvalue_nw<=max_pvalue_cutoff)
