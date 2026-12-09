@@ -2,7 +2,7 @@ Please acknowledge the our work in your publications by citing the following ref
 
 Jens Hansen, Ravi Iyengar. Functional cooperation, adaptation and synchronization of subcellular processes in cellular neighborhoods as inferred from spatial transcriptomics. bioRxiv 2026.11.24.768887; doi: https://doi.org/10.64898/2026.11.24.768887
 
-The code was written by Jens Hansen working for the Ravi Iyengar lab.
+The code was written by Jens Hansen working for the Ravi Iyengar lab at Icahn School of Medicine, Mount Sinai, New York.
 
 It is made available under an Apache 2.0 license.
 
