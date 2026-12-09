@@ -1,0 +1,4 @@
+The uploaded code was used to analyze spatial transcriptomics data. Please cite our reference:<br>
+<br>
+Functional cooperation, adaptation and synchronization of subcellular processes in cellular neighborhoods as inferred from spatial transcriptomics
+Jens Hansen, Ravi Iyengar. bioRxiv 2026.11.24.768887; doi: https://doi.org/10.64898/2026.11.24.768887
