@@ -3,4 +3,4 @@ The uploaded code was used to analyze spatial transcriptomics data. Please ackno
 Functional cooperation, adaptation and synchronization of subcellular processes in cellular neighborhoods as inferred from spatial transcriptomics
 Jens Hansen, Ravi Iyengar. bioRxiv 2026.11.24.768887; doi: https://doi.org/10.64898/2026.11.24.768887.<br>
 <br>
-The code can be opened and executed with Visual Studio.
+C# and R code can be opened and executed with Visual Studio and RStudio, respectively.
